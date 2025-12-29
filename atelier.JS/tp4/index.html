@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier JS</title>
+</head>
+<body>
+  <h1>Atelier JavaScript</h1>
+  
+  <script>
+   let notes = [10, 15, 8, 18, 12];
+
+for (let note of notes) {
+  if (note < 10) {
+    console.log("Note inférieure à 10 détectée. Arrêt du script.");
+    break;
+  }
+}
+
+notes.sort((a, b) => a - b);
+console.log("Croissant :", notes);
+
+notes.reverse();
+console.log("Décroissant :", notes);
+  </script>
+</body>
+</html>

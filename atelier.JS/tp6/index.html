@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier JS</title>
+</head>
+<body>
+  <h1>Atelier JavaScript</h1>
+  
+  <script>
+   let produits = [
+  { nom: "PC", prix: 5000, quantite: 5 },
+  { nom: "Téléphone", prix: 3000, quantite: 10 }
+];
+
+function afficherProduits() {
+  for (let p of produits) {
+    console.log(`${p.nom} - ${p.prix}Dh - Stock: ${p.quantite}`);
+  }
+}
+
+function vendreProduit(nom, qte) {
+  for (let p of produits) {
+    if (p.nom === nom) {
+      if (p.quantite >= qte) {
+        p.quantite -= qte;
+        console.log("Vente effectuée");
+      } else {
+        console.log("Stock insuffisant");
+      }
+    }
+  }
+}
+
+afficherProduits();
+vendreProduit("PC", 2);
+afficherProduits();
+  </script>
+</body>
+</html>

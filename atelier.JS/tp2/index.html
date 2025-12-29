@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier JS</title>
+</head>
+<body>
+  <h1>Atelier JavaScript</h1>
+  
+  <script>
+let password;
+
+while (true) {
+  password = prompt("Entrez un mot de passe (ou 'exit' pour quitter)");
+
+  if (password === "exit") break;
+
+  let force = "";
+
+  if (password.length < 8) {
+    force = "faible";
+  } else if (password.length <= 12) {
+    force = "moyen";
+  } else {
+    force = "fort";
+  }
+
+  alert("Force du mot de passe : " + force);
+}
+  </script>
+</body>
+</html>

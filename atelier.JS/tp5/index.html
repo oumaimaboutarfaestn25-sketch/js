@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier JS</title>
+</head>
+<body>
+  <h1>Atelier JavaScript</h1>
+  
+  <script>
+    let notes = [];
+
+for (let i = 0; i < 5; i++) {
+  let note = Number(prompt(`Entrez la note ${i + 1}`));
+  notes.push(note);
+}
+
+const calculerMoyenne = (tab) => {
+  let somme = 0;
+  let count = 0;
+
+  for (let n of tab) {
+    if (n < 0) {
+      console.log("Note négative ignorée :", n);
+      continue;
+    }
+    somme += n;
+    count++;
+  }
+  return somme / count;
+};
+
+console.log("Moyenne :", calculerMoyenne(notes));
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier JS</title>
+</head>
+<body>
+  <h1>Atelier JavaScript</h1>
+  
+  <script>
+    let montant = Number(prompt("Entrez le montant de vos achats :"));
+    let reduction = 0;
+
+    if (montant < 200) {
+      reduction = montant * 0.05;
+    } else if (montant >= 200 && montant <= 500) {
+      reduction = montant * 0.10;
+    } else {
+      reduction = montant * 0.20;
+    }
+
+    let total = montant - reduction;
+
+    console.log(`Pour un montant de ${montant}Dh, votre réduction est de ${reduction}Dh et le total est ${total}Dh`);
+  </script>
+</body>
+</html>
